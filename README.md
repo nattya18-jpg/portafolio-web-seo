@@ -30,3 +30,23 @@ WordPress · SEO técnico · Arquitectura de contenidos · Documentación técni
 
 ## Nota de confidencialidad
 Este repositorio reúne únicamente la descripción pública de mi rol y los enlaces a las webs ya publicadas. No contiene credenciales, accesos, bases de datos, copias internas, métricas comerciales ni información privada de clientes o empresas.
+
+## Vista pública y recursos visuales
+
+Muestra de páginas publicadas y piezas visuales creadas durante mi experiencia (sin información interna ni archivos privados):
+
+### Estructura y contenidos publicados
+
+#### Massy Motors Rentals — Destinos recomendados en Colombia
+![Contenido publicado en Massy Motors Rentals](contenido%20massy.jpg)
+
+#### Enterprise Rent-A-Car — Movilidad corporativa
+![Contenido publicado en Enterprise](contenido%20enterprise.jpg)
+
+#### Alamo Rent A Car — Guía para turistas en Colombia
+![Contenido publicado en Alamo](contenido%20alamo.jpg)
+
+### Recursos visuales creados
+
+#### Alamo Rent A Car — Banner de Semana Santa
+![Pieza visual Semana Santa para Alamo](Semana_Santa_sin_multitudes_rutas_alternativas_para_abril.jpg)
