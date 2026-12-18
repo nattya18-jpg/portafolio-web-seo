@@ -38,13 +38,18 @@ Muestra de páginas publicadas y piezas visuales creadas durante mi experiencia 
 ### Estructura y contenidos publicados
 
 #### Massy Motors Rentals — Destinos recomendados en Colombia
-![Contenido publicado en Massy Motors Rentals](contenido%20massy.jpg)
+![Contenido publicado en Massy Motors Rentals](contenido%20massy.png)
 
 #### Enterprise Rent-A-Car — Movilidad corporativa
 ![Contenido publicado en Enterprise](contenido%20enterprise.jpg)
 
 #### Alamo Rent A Car — Guía para turistas en Colombia
-![Contenido publicado en Alamo](contenido%20alamo.jpg)
+![Contenido publicado en Alamo](contenido%20alamo.png)
+
+### Recursos visuales creados
+
+#### Alamo Rent A Car — Banner de Semana Santa
+![Pieza visual Semana Santa para Alamo](Semana_Santa_sin_multitudes_rutas_alternativas_para_abril.jpg)
 
 ### Recursos visuales creados
 
