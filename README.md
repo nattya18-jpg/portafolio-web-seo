@@ -49,9 +49,5 @@ Muestra de páginas publicadas y piezas visuales creadas durante mi experiencia 
 ### Recursos visuales creados
 
 #### Alamo Rent A Car — Banner de Semana Santa
-![Pieza visual Semana Santa para Alamo](Semana_Santa_sin_multitudes_rutas_alternativas_para_abril.jpg)
+![Pieza visual Semana Santa para Alamo](Semana_Santa_sin_multitudes_rutas_alternativas_para_abril.png)
 
-### Recursos visuales creados
-
-#### Alamo Rent A Car — Banner de Semana Santa
-![Pieza visual Semana Santa para Alamo](Semana_Santa_sin_multitudes_rutas_alternativas_para_abril.jpg)
